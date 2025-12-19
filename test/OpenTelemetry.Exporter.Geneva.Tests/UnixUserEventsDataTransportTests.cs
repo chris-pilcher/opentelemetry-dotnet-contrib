@@ -49,7 +49,7 @@ public class UnixUserEventsDataTransportTests
         this.testOutputHelper = testOutputHelper;
     }
 
-    [SkipUnlessPlatformMatchesFact(TestPlatform.Linux, requireElevatedProcess: true, Skip = "https://github.com/open-telemetry/opentelemetry-dotnet-contrib/issues/2326")]
+    [SkipUnlessPlatformMatchesFact(TestPlatform.Linux, requireElevatedProcess: true)]
     public void UserEvents_Enabled_Success_Linux()
     {
         EnsureUserEventsEnabled();
@@ -111,7 +111,7 @@ public class UnixUserEventsDataTransportTests
         }
     }
 
-    [SkipUnlessPlatformMatchesFact(TestPlatform.Linux, requireElevatedProcess: true, Skip = "https://github.com/open-telemetry/opentelemetry-dotnet-contrib/issues/2326")]
+    [SkipUnlessPlatformMatchesFact(TestPlatform.Linux, requireElevatedProcess: true)]
     public void UserEvents_Disabled_Success_Linux()
     {
         EnsureUserEventsEnabled();
@@ -141,7 +141,7 @@ public class UnixUserEventsDataTransportTests
         }
     }
 
-    [SkipUnlessPlatformMatchesFact(TestPlatform.Linux, requireElevatedProcess: true, Skip = "https://github.com/open-telemetry/opentelemetry-dotnet-contrib/issues/2326")]
+    [SkipUnlessPlatformMatchesFact(TestPlatform.Linux, requireElevatedProcess: true)]
     public void UserEvents_Logs_Success_Linux()
     {
         var listener = new PerfTracepointListener(
